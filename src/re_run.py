@@ -3,9 +3,9 @@ import joblib
 import pandas as pd
 
 # Load the trained VotingClassifier model
-voting_clf = joblib.load(r'C:\Users\elich\Documents\PROJECT\CUEduHelp\model\Recommender\voting_classifier_model.pkl')
-label_encoder = joblib.load(r'C:\Users\elich\Documents\PROJECT\CUEduHelp\model\Recommender\label_encoder.pkl')
-feature_names = joblib.load(r'C:\Users\elich\Documents\PROJECT\CUEduHelp\model\Recommender\feature_names.pkl')
+voting_clf = joblib.load(r'C:\Users\teren\OneDrive\Documents\GUUEduHelp\model\Recommender\voting_classifier_model.pkl')
+label_encoder = joblib.load(r'C:\Users\teren\OneDrive\Documents\GUUEduHelp\model\Recommender\label_encoder.pkl')
+feature_names = joblib.load(r'C:\Users\teren\OneDrive\Documents\GUUEduHelp\model\Recommender\feature_names.pkl')
 
 
 # Define the course requirements

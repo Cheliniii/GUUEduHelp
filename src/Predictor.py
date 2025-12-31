@@ -3,9 +3,9 @@ import joblib
 import pandas as pd
 
 # Load the trained model, label encoder, and feature names
-model = joblib.load(r"C:\Users\elich\Documents\PROJECT\CUEduHelp\model\Predictive\trained_model_combined.pkl")
-label_encoder = joblib.load(r"C:\Users\elich\Documents\PROJECT\CUEduHelp\model\Predictive\label_encoder.pkl")
-feature_names = joblib.load(r"C:\Users\elich\Documents\PROJECT\CUEduHelp\model\Predictive\feature_names.pkl")
+model = joblib.load(r"C:\Users\teren\OneDrive\Documents\GUUEduHelp\model\Predictive\trained_model_combined.pkl")
+label_encoder = joblib.load(r"C:\Users\teren\OneDrive\Documents\GUUEduHelp\model\Predictive\label_encoder.pkl")
+feature_names = joblib.load(r"C:\Users\teren\OneDrive\Documents\GUUEduHelp\model\Predictive\feature_names.pkl")
 
 def preprocess_input(gender, college, level, openness, conscientiousness):
     gender_dict = {'Male': 'GENDER_MALE', 'Female': 'GENDER_FEMALE'}

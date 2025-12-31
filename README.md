@@ -1,6 +1,6 @@
-# CUEduHelp
+# GUUEduHelp
 
-CUEduHelp is a Python-based application that helps prospective and enrolled students in predicting their CGPA class and recommending courses based on their WAEC and JAMB scores, as well as their personality traits.
+GUUEduHelp is a Python-based application that helps prospective and enrolled students in predicting their CGPA class and recommending courses based on their WAEC and JAMB scores, as well as their personality traits.
 
 ## Features
 

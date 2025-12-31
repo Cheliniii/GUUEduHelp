@@ -2,7 +2,7 @@
 import sqlite3
 
 def insert_enrolled_student(student_info):
-    connection = sqlite3.connect("c:/Users/elich/Documents/PROJECT/CUEduHelp/database/students.db")
+    connection = sqlite3.connect("C:/Users/teren/OneDrive/Documents/GUUEduHelp/database/students.db")
     cursor = connection.cursor()
 
     cursor.execute("SELECT 1 FROM enrolled_students WHERE id = ?", (student_info['id'],))
@@ -21,7 +21,7 @@ def insert_enrolled_student(student_info):
     connection.close()
 
 def insert_prospective_student(student_info):
-    connection = sqlite3.connect("c:/Users/elich/Documents/PROJECT/CUEduHelp/database/students.db")
+    connection = sqlite3.connect("C:/Users/teren/OneDrive/Documents/GUUEduHelp/database/students.db")
     cursor = connection.cursor()
 
     cursor.execute("SELECT 1 FROM prospective_students WHERE id = ?", (student_info['id'],))

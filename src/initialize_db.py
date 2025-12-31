@@ -50,5 +50,5 @@ def initialize_db(db_path):
     connection.close()
 
 if __name__ == "__main__":
-    db_path = "c:/Users/elich/Documents/PROJECT/CUEduHelp/database/students.db"
+    db_path = "C:/Users/teren/OneDrive/Documents/GUUEduHelp/database/students.db"
     initialize_db(db_path)

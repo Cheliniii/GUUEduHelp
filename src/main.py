@@ -29,10 +29,10 @@ personality_questions = [
     ("Conscientiousness", "Is easily distracted", True)
 ]
 
-class CUEduHelp(QMainWindow):
+class GUUEduHelp(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("CUEduHelp")
+        self.setWindowTitle("GUUEduHelp")
         self.setGeometry(100, 100, 800, 600)
         self.stack = QStackedWidget(self)
         self.setCentralWidget(self.stack)
@@ -465,6 +465,6 @@ class CUEduHelp(QMainWindow):
 
 if __name__ == "__main__":
     app = QApplication(sys.argv)
-    main_window = CUEduHelp()
+    main_window = GUUEduHelp()
     main_window.show()
     sys.exit(app.exec_())
